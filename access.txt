@@ -1,0 +1,2 @@
+# HAIL team access list - one line per teammate (hash, then a nickname)
+ac6a702822ac702ae41cf49a6de6d6ff4efda221432303e2c4202974993eb635  owner
