@@ -1,6 +1,6 @@
 # HAIL team access list - one line per teammate (hash, then a nickname)
-ac6a702822ac702ae41cf49a6de6d6ff4efda221432303e2c4202974993eb635  owner
-9304968f12e7d42eedcc7c85d60ec604dedea7c5f68b65fad2ed790ca58b0143  Lauro
+ac6a702822ac702ae41cf49a6de6d6ff4efda221432303e2c4202974993eb635  owner tester
+9304968f12e7d42eedcc7c85d60ec604dedea7c5f68b65fad2ed790ca58b0143  Lauro tester
 33930ea197bae9b0f9bc6645a44f4d39fece62c225f94e9c83a46ae6bfff0582  Alex
 78cf384ab959bedf2486e79e0fa7d303c25ba8304eac360e085f777fb1eb8b75  Devin
 af114d31b0f57d3f6cf7e327a607f7263f6211e3eec38ec8a67d60e2ba1ced49  Lucas
